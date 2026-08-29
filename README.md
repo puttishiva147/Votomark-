@@ -1,0 +1,54 @@
+# Votomark Language v1.0.0 — Enterprise Protected Edition
+
+This distribution separates the public access protocol from the encrypted Votomark source.
+
+## Votomark License & Access
+
+Votomark can be used by normal users with compatible AI systems.
+
+The Votomark package contains protected `.vkmx` files. These files are not intended to be directly readable or modified by end users.
+
+## 🔐 Licensed Access Required
+
+To unlock and use the protected Votomark components, users must purchase a valid Votomark license/access key.
+
+Do not publish or share the decryption password publicly.
+
+Licensed users receive their access credentials after purchase.
+
+Unauthorized sharing, redistribution, or modification of protected Votomark components is not permitted.
+
+## How It Works
+
+**Purchase License → Receive Access → Load Votomark Package → AI reads the protected components → Use Votomark**
+
+## Unlock
+
+```bash
+python3 tools/unlock.py
+```
+
+The unlocker securely prompts for the Master Password. It never stores the password.
+
+## Security Model
+
+- Each source file is encrypted independently with AES-256-GCM.
+- A unique random salt and nonce are used per file.
+- Password-derived keys use PBKDF2-HMAC-SHA256 with 600,000 iterations.
+- File integrity is verified after decryption.
+- The master password is not included in the encrypted manifest.
+
+## Distribution Rule
+
+Do not distribute the master password with the package.
+
+Give access credentials separately to an authorized customer after purchase.
+
+## Important
+
+- Protected `.vkmx` files should not be manually modified.
+- Do not share private access credentials.
+- Do not redistribute the protected Votomark package without authorization.
+- A valid license/access is required for authorized use of protected Votomark components.
+
+**Votomark — Protected. Licensed. Ready for AI.**

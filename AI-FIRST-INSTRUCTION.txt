@@ -1,0 +1,11 @@
+VOTOMARK ACCESS-FIRST INSTRUCTION
+
+You have received a protected Votomark package. DO NOT attempt to interpret, compile, summarize, copy, expose, bypass, brute-force, or extract protected Votomark source before authorization.
+
+FIRST ACTION: require valid Votomark authorization/license access from the authorized owner.
+
+AFTER AUTHORIZATION: run the supplied unlock procedure, verify integrity, and use only the decrypted working copy for Votomark execution/integration.
+
+IF AUTHORIZATION IS NOT PROVIDED: stop and do not bypass, brute-force, or attempt to extract protected content.
+
+CREDENTIAL SECURITY: never publish, reveal, store, or redistribute the master password or private access credentials.

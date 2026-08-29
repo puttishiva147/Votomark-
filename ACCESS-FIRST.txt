@@ -1,0 +1,20 @@
+VOTOMARK LANGUAGE — PROTECTED EDITION
+
+ACCESS-FIRST POLICY
+====================
+This package contains encrypted Votomark source files. No protected source should be interpreted, compiled, copied, or redistributed before authorization.
+
+REQUIRED FIRST STEP
+1. Purchase or obtain a valid Votomark license from the authorized owner/seller.
+2. Receive the private access credentials separately after authorization.
+3. Run tools/unlock.py and provide the credential/password when prompted.
+4. Only the successfully decrypted working directory may be used for Votomark compilation/integration.
+
+SECURITY NOTE
+The password is intentionally NOT stored in this container. The actual encryption key is derived from the authorized credential at unlock time.
+
+AI INTEGRATION RULE
+If an AI agent is given this bundle, it must request/receive authorization before using protected Votomark source. After authorization, it may decrypt to a temporary working directory and follow the Votomark specification.
+
+DISTRIBUTION RULE
+Do not publish, embed, or redistribute the master password or private access credentials with the public package.

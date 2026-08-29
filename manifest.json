@@ -1,0 +1,79 @@
+{
+  "format": "Votomark Protected Container",
+  "version": "1.0.0",
+  "cipher": "AES-256-GCM",
+  "kdf": "PBKDF2-HMAC-SHA256",
+  "iterations": 600000,
+  "files": [
+    {
+      "path": "LICENSE.txt.vkmx",
+      "original": "LICENSE.txt",
+      "salt": "d2580e3beae88eba639e36576c49873c",
+      "nonce": "ebd02e93331db395155cf3ba",
+      "sha256": "4a818a648d1c30ee2b286aba644b9b312eb25b5b2696d9383d97214a4f4a7a4d"
+    },
+    {
+      "path": "README.txt.vkmx",
+      "original": "README.txt",
+      "salt": "4922bab61f9398f34a650d24643b49df",
+      "nonce": "68e3acdfb86f07a3085eaf04",
+      "sha256": "0e6342c4c72e970ac9716cd9f368a7aa71ecb167428010a8300389fcaac2f22b"
+    },
+    {
+      "path": "compiler.vtm.vkmx",
+      "original": "compiler.vtm",
+      "salt": "c1ba245b0b97e80680cedfdf8240531f",
+      "nonce": "e2d921af81304224b6b1a26e",
+      "sha256": "90a5ca04c06c18e08a541be1b4235d74c78825129ff2c1f58e45f0f2d46c1875"
+    },
+    {
+      "path": "config.json.vkmx",
+      "original": "config.json",
+      "salt": "57781959aa9f43cded4e4ba24d62d828",
+      "nonce": "075b35a141fbc0751690bffd",
+      "sha256": "49997aebefe264c7baa78f809397d8bb840b89c24534c5bb5f0ab17005a7d501"
+    },
+    {
+      "path": "handoff.vtm.vkmx",
+      "original": "handoff.vtm",
+      "salt": "2a5cda7213a6191bea05fe6101bbf475",
+      "nonce": "bf3f20d0dfad6eec580c6a76",
+      "sha256": "d2492c91b09bf3ff2ad65ce2a22c9a496acf53a98526eebe64e05fafcdcfcad5"
+    },
+    {
+      "path": "project.vtm.vkmx",
+      "original": "project.vtm",
+      "salt": "a0f9010712994a7f731b76fbb1e4d107",
+      "nonce": "e87d400946d5bab1a921bb37",
+      "sha256": "72d41efc32d7734effd95ceb66f6038945a5ceaa5c4b5e1bbec2b8342caf2aa9"
+    },
+    {
+      "path": "resume.vtm.vkmx",
+      "original": "resume.vtm",
+      "salt": "13485bba691514ffaf29e2ac010dd5b5",
+      "nonce": "bea4f7b3ba3b97e0d5ff85e0",
+      "sha256": "ae7de99dd5fffbe76864b776432563342d74dad05df9ebdd4f8f2ead75418981"
+    },
+    {
+      "path": "schema.json.vkmx",
+      "original": "schema.json",
+      "salt": "70b191b9f436522bcf9a7b1fe16a98db",
+      "nonce": "515a82ff0be9f03784479cb8",
+      "sha256": "0c605e08d18af3f8cf13c104b665d39631c9c7fa272eb5623434343bc9fa3389"
+    },
+    {
+      "path": "system.vtm.vkmx",
+      "original": "system.vtm",
+      "salt": "4c7d5719185aa69f5fd82ec9fc9ebdaa",
+      "nonce": "64133d5c6e3a555dce415d06",
+      "sha256": "cbc629c937fe3bd2df4728961033a3b3c2acc724dc40ed257bc213001a00b506"
+    },
+    {
+      "path": "votomark.vtm.vkmx",
+      "original": "votomark.vtm",
+      "salt": "19f1775ad8d3068ebdc9bcdbfdda56b0",
+      "nonce": "a17c28a9feec361efa2e3eb1",
+      "sha256": "a42037c9940afaa4b4306b8b73970f788f52b1db1d7d36cc29a0b3845e067305"
+    }
+  ]
+}
